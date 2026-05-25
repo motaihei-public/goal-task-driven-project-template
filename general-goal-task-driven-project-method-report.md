@@ -30,7 +30,7 @@
 主な内容:
 
 - Goal はユーザー設定またはユーザー承認で正式化する。
-- Codex は Goal 候補を提案できるが、未承認のまま active 化しない。
+- AIエージェントは Goal 候補を提案できるが、未承認のまま active 化しない。
 - Goal には成功条件、非対象、停止条件、承認ゲートを必須にする。
 - Cycle は Goal 状態を読み、次アクションを構造化して選ぶ。
 - Task は実作業単位で、完了条件と検証方法を必ず持つ。
@@ -150,7 +150,7 @@ Cycle 終了時には `cycle_result.md` に以下を書く。
 | --- | --- |
 | `docs/project_index.md` | プロジェクト全体の入口。どの正本資料を見るかの索引 |
 | `docs/goals/goal_index.md` | ユーザー承認済み Goal の正本 |
-| `docs/goals/goal_candidates.md` | Codex が提案した未完了・未承認 Goal 候補 |
+| `docs/goals/goal_candidates.md` | AIエージェントが提案した未完了・未承認 Goal 候補 |
 | `docs/tasks/task_board.md` | 進行中、予定、完了、停止中 Task の正本 |
 | `docs/tasks/issue_backlog.md` | 横断的な残課題、制約、ブロッカー |
 | `docs/decisions/decision_log.md` | Goal / Task をまたぐ決定履歴 |
@@ -261,7 +261,7 @@ Task ボード、課題バックログ、Task ごとの brief / decision / quest
 
 ### goal_candidates.md
 
-Codex が提案し、まだユーザー承認または正式化されていない Goal 候補の置き場。
+AIエージェントが提案し、まだユーザー承認または正式化されていない Goal 候補の置き場。
 
 記載内容:
 
@@ -531,6 +531,6 @@ docs/runbooks/README.md
 - 質問は decision list から派生させる。
 - Blocking 質問がある場合は実装しない。
 - 失敗や制約を消さずに backlog / result / state へ残す。
-- 正本資料は最後に本体 Codex または Orchestrator が更新する。
+- 正本資料は最後に主担当のAIエージェントまたは Orchestrator が更新する。
 - 大量成果物は artifact index に全件記録せず、入口と manifest / lineage を記録する。
 

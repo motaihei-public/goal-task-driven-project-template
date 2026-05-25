@@ -11,14 +11,14 @@
 ## 基本原則
 
 1. Goal はユーザーが設定、またはユーザー承認によって正式化する。
-2. Codex は Goal 候補を提案してよいが、ユーザー承認なしに Goal を active 化しない。
+2. AIエージェントは Goal 候補を提案してよいが、ユーザー承認なしに Goal を active 化しない。
 3. Goal は成功条件、非対象、停止条件、承認ゲートを必ず持つ。
 4. Cycle は Goal 状態を読み、次アクションを構造化して選ぶ。
 5. Task は実作業単位で、完了条件と検証方法を必ず持つ。
 6. Task 開始時は決め事優先で仕様を詰める。
 7. 質問リストは decision_list から派生させる。
 8. Worker Agent には担当範囲、編集許可範囲、編集禁止範囲、報告項目を渡す。
-9. 正本資料の最終更新は Orchestrator または本体 Codex が行う。
+9. 正本資料の最終更新は Orchestrator または主担当のAIエージェントが行う。
 10. 未解決課題、既知制約、失敗結果は削除せず記録する。
 
 ## 正本資料
@@ -27,7 +27,7 @@
 | --- | --- |
 | `docs/project_index.md` | プロジェクト全体の入口 |
 | `docs/goals/goal_index.md` | ユーザー承認済み Goal の正本 |
-| `docs/goals/goal_candidates.md` | Codex が提案した Goal 候補 |
+| `docs/goals/goal_candidates.md` | AIエージェントが提案した Goal 候補 |
 | `docs/tasks/task_board.md` | 実行中・予定・停止中・完了 Task の正本 |
 | `docs/tasks/issue_backlog.md` | 横断的な残課題 |
 | `docs/decisions/decision_log.md` | 横断的な決定履歴 |
@@ -37,7 +37,7 @@
 ## Goal ルール
 
 - `goal_index.md` には、ユーザー承認済み Goal だけを載せる。
-- Codex が提案した Goal は、まず `goal_candidates.md` に置く。
+- AIエージェントが提案した Goal は、まず `goal_candidates.md` に置く。
 - 新規 Goal 候補を作成する場合、候補表の 1 行だけで終わらせず、必ず `GC-xxxx 詳細` 節を追加する。
 - Goal 候補の詳細節には、最低限 `Goal名`, `Goal本文`, `対応マイルストーン`, `推奨成果物`, `非対象`, `推奨成功条件` を含める。
 - secrets、外部アカウント操作、破壊的変更、新規依存、長時間実行、大容量成果物生成、本番操作、自動 promotion、active switching などの安全境界は、関係が薄い場合でも非対象または承認ゲートとして明示する。

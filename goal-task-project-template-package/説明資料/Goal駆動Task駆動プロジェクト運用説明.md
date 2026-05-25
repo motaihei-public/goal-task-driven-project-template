@@ -166,7 +166,7 @@ Git の `user.name` / `user.email` 未設定などで初回コミットに失敗
 主な内容:
 
 - Goal はユーザー承認によって正式化する。
-- Codex は Goal 候補を提案できるが、未承認のまま active 化しない。
+- AIエージェントは Goal 候補を提案できるが、未承認のまま active 化しない。
 - Goal には成功条件、非対象、停止条件、承認ゲートを必ず持たせる。
 - Cycle は Goal 状態を読んで次アクションを選ぶ。
 - Task は実作業単位として、完了条件と検証方法を持つ。
@@ -181,7 +181,7 @@ Git の `user.name` / `user.email` 未設定などで初回コミットに失敗
 | --- | --- |
 | `docs/project_index.md` | プロジェクト全体の入口 |
 | `docs/goals/goal_index.md` | ユーザー承認済み Goal の正本 |
-| `docs/goals/goal_candidates.md` | Codex が提案した Goal 候補 |
+| `docs/goals/goal_candidates.md` | AIエージェントが提案した Goal 候補 |
 | `docs/tasks/task_board.md` | 実行中・予定・停止中・完了 Task の正本 |
 | `docs/tasks/issue_backlog.md` | 横断的な残課題 |
 | `docs/decisions/decision_log.md` | 横断的な決定履歴 |
@@ -190,7 +190,7 @@ Git の `user.name` / `user.email` 未設定などで初回コミットに失敗
 
 ## Goal 駆動 + Task 駆動の基本フロー
 
-1. Codex またはユーザーが Goal 候補を作る。
+1. AIエージェントまたはユーザーが Goal 候補を作る。
 2. 未承認の Goal 候補は `docs/goals/goal_candidates.md` に記録する。
 3. ユーザー承認後、正式 Goal として `docs/goals/goal_index.md` に登録する。
 4. Goal ごとに `goal_contract.md`, `goal_state.md`, `goal_decision_list_01.md`, `goal_question_list_01.md` を作る。

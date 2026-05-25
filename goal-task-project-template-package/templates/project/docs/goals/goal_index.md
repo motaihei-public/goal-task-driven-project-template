@@ -2,7 +2,7 @@
 
 このファイルは、ユーザー承認済み Goal の正本です。
 
-Codex が提案しただけの Goal は [goal_candidates.md](goal_candidates.md) に置きます。
+AIエージェントが提案しただけの Goal は [goal_candidates.md](goal_candidates.md) に置きます。
 
 ## 進行中 Goal
 

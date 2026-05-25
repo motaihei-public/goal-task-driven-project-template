@@ -20,7 +20,7 @@
 ## 運用
 
 - Goal はユーザー承認済みのみ `goal_index.md` に載せる。
-- Codex 提案の未承認 Goal は `goal_candidates.md` に置く。
+- AIエージェントが提案したの未承認 Goal は `goal_candidates.md` に置く。
 - 完了済み候補から正式 Goal への対応履歴は `goal_candidate_history.md` に記録する。
 - Task 開始時は実装前に decision list を作成する。
 - Blocking 質問がある場合は停止する。
