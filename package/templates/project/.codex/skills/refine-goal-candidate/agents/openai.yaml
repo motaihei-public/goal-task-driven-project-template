@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refine Goal Candidate"
+  short_description: "Detail a Goal candidate before formalization."
+  default_prompt: "Refine a Goal candidate before formalization by checking existing project documents, asking one high-impact question at a time, and updating goal_candidates.md with scope, non-goals, success criteria, failure handling, and Blocking questions."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Start Next Goal"
+  short_description: "Formalize, start, verify, and close the next Goal."
+  default_prompt: "Start the next Goal"

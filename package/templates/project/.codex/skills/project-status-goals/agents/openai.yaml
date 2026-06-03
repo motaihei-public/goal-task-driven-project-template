@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Status Goals"
+  short_description: "Goal/Task status and goal candidate summaries"
+  default_prompt: "Use $project-status-goals to report current project progress and formalizable goal candidates."

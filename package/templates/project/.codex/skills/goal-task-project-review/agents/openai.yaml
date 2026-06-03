@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal/Task Project Review"
+  short_description: "Review project state and update planning or Goal/Task artifacts."
+  default_prompt: "Review the current project state and update planning docs, Goal/Task indexes, inventories, or decision logs as needed."

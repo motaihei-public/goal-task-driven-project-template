@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit With Plan"
+  short_description: "Plan, split by meaning, verify, and commit safely."
+  default_prompt: "Goal単位を第一に、対応の意味ごとにコミット計画を立てて、適切にステージし、検証してからコミットしてください。"

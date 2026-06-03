@@ -1,8 +1,0 @@
-.codex/
-.env
-.env.*
-*.log
-tmp/
-dist/
-build/
-

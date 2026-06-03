@@ -1,0 +1,9 @@
+.codex/*
+!.codex/skills/
+!.codex/skills/**
+.env
+.env.*
+*.log
+tmp/
+dist/
+build/
